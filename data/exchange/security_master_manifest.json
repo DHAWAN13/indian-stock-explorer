@@ -1,16 +1,16 @@
 {
   "BSE": {
-    "date": "2026-12-10",
-    "eligible_equity_records": 5596,
-    "file": "BSE_EQ_SCRIP_10122026.csv",
-    "source_archive_member": "SCRIP/BSE_EQ_SCRIP_10122026.csv",
+    "date": "2026-12-11",
+    "eligible_equity_records": 5735,
+    "file": "BSE_EQ_SCRIP_11122026.csv",
+    "source_archive_member": "SCRIP/BSE_EQ_SCRIP_11122026.csv",
     "source_url": "https://www.bseindia.com/downloads/Help/file/scrip.zip"
   },
   "NSE": {
-    "date": "2026-12-10",
-    "eligible_equity_records": 4090,
-    "file": "NSE_CM_security_10122026.csv.gz",
-    "source_url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_10122026.csv.gz"
+    "date": "2026-12-11",
+    "eligible_equity_records": 4091,
+    "file": "NSE_CM_security_11122026.csv.gz",
+    "source_url": "https://nsearchives.nseindia.com/content/cm/NSE_CM_security_11122026.csv.gz"
   },
   "schema_version": 1
 }
